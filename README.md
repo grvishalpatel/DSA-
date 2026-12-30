@@ -16,28 +16,6 @@ The goal is to solve problems systematically, understand the underlying patterns
 
 ---
 
-## 🧩 DSA Patterns
-
-| #  | Pattern / Topic          | Status         |
-| -- | ------------------------ | -------------- |
-| 01 | Arrays                   | 🔄 In Progress |
-| 02 | Strings                  | ⏳ Upcoming     |
-| 03 | Two Pointers             | ⏳ Upcoming     |
-| 04 | Sliding Window           | ⏳ Upcoming     |
-| 05 | Binary Search            | ⏳ Upcoming     |
-| 06 | Hashing                  | ⏳ Upcoming     |
-| 07 | Linked List              | ⏳ Upcoming     |
-| 08 | Stack & Queue            | ⏳ Upcoming     |
-| 09 | Recursion & Backtracking | ⏳ Upcoming     |
-| 10 | Trees                    | ⏳ Upcoming     |
-| 11 | Binary Search Tree       | ⏳ Upcoming     |
-| 12 | Heap / Priority Queue    | ⏳ Upcoming     |
-| 13 | Greedy                   | ⏳ Upcoming     |
-| 14 | Graphs                   | ⏳ Upcoming     |
-| 15 | Dynamic Programming      | ⏳ Upcoming     |
-
----
-
 ## 💻 Language
 
 Currently solving problems using:
